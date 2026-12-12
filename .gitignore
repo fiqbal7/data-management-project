@@ -1,0 +1,10 @@
+# secrets
+.env
+# raw data is attached to the GitHub releases, not committed (only the manifest is)
+data/raw/*
+!data/raw/manifest.json
+# python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/

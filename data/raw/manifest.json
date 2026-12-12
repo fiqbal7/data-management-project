@@ -1,0 +1,115 @@
+{
+  "airbnb_listings.csv.gz": {
+    "source": "Inside Airbnb",
+    "method": "direct download",
+    "url": "https://data.insideairbnb.com/italy/lombardy/milan/2026-09-19/data/listings.csv.gz",
+    "snapshot": "2026-09-19",
+    "licence": "CC BY 4.0",
+    "records": 25338,
+    "retrieved_utc": "2026-12-12T16:03:40+00:00",
+    "bytes": 14955780,
+    "sha256": "23f51e357f0a779522ca4bdb5fb6fc1f7f98aa93c2711200085c813721368bd3"
+  },
+  "airbnb_neighbourhoods.geojson": {
+    "source": "Inside Airbnb",
+    "method": "direct download",
+    "url": "https://data.insideairbnb.com/italy/lombardy/milan/2026-09-19/visualisations/neighbourhoods.geojson",
+    "snapshot": "2026-09-19",
+    "licence": "CC BY 4.0",
+    "records": 88,
+    "retrieved_utc": "2026-12-12T16:03:40+00:00",
+    "bytes": 156289,
+    "sha256": "6e0dfe3f1723a02ff040076a2bcd4ef34eed0d7a4a2ab704090b324eaf3b0179"
+  },
+  "comune_metro_stops.json": {
+    "source": "Comune di Milano",
+    "dataset_id": "ds535_atm-fermate-linee-metropolitane",
+    "title": "ATM - Fermate linee metropolitane",
+    "licence": "Creative Commons Attribution",
+    "dataset_modified": "2026-07-24T14:01:45.889813",
+    "retrieved_utc": "2026-12-12T16:03:40+00:00",
+    "method": "CKAN package_show + datastore_search (paged)",
+    "resource_id": "0f4d4d05-b379-45a4-9a10-412a34708484",
+    "url": "https://dati.comune.milano.it/api/3/action/datastore_search?resource_id=0f4d4d05-b379-45a4-9a10-412a34708484",
+    "fields": [
+      "id_amat",
+      "nome",
+      "linee",
+      "LONG_X_4326",
+      "LAT_Y_4326",
+      "Location"
+    ],
+    "records": 130,
+    "bytes": 27419,
+    "sha256": "b06dcee12de44ae21bfcd40978490cea2fb23a7ba4cca66ad7cf70ca3d98a60b"
+  },
+  "comune_metro_routes.json": {
+    "source": "Comune di Milano",
+    "dataset_id": "ds539_atm-percorsi-linee-metropolitane",
+    "title": "ATM - Percorsi linee metropolitane",
+    "licence": "Creative Commons Attribution",
+    "dataset_modified": "2026-07-24T14:01:42.916478",
+    "retrieved_utc": "2026-12-12T16:03:41+00:00",
+    "method": "CKAN package_show + datastore_search (paged)",
+    "resource_id": "f3ce3f16-0e13-4136-bbe1-d1b37b612f6f",
+    "url": "https://dati.comune.milano.it/api/3/action/datastore_search?resource_id=f3ce3f16-0e13-4136-bbe1-d1b37b612f6f",
+    "fields": [
+      "linea",
+      "mezzo",
+      "percorso",
+      "nome",
+      "lung_km",
+      "num_ferm",
+      "LONG_X_4326_CENTROID",
+      "LAT_Y_4326_CENTROID",
+      "Location"
+    ],
+    "records": 31,
+    "bytes": 9643,
+    "sha256": "bb9a9d706f83dff0cd772821f778600513a985d0bc654cdc9c706c6eeef2aa00"
+  },
+  "comune_metro_route_stops.json": {
+    "source": "Comune di Milano",
+    "dataset_id": "ds533_atm-composizione-percorsi-linee-metropolitane",
+    "title": "ATM - Composizione percorsi linee metropolitane",
+    "licence": "Creative Commons Attribution",
+    "dataset_modified": "2026-07-24T14:01:47.776104",
+    "retrieved_utc": "2026-12-12T16:03:41+00:00",
+    "method": "CKAN package_show + datastore_search (paged)",
+    "resource_id": "0555a0ae-9493-46ca-bc3d-65544f4e99b2",
+    "url": "https://dati.comune.milano.it/api/3/action/datastore_search?resource_id=0555a0ae-9493-46ca-bc3d-65544f4e99b2",
+    "fields": [
+      "percorso",
+      "num",
+      "id_ferm"
+    ],
+    "records": 650,
+    "bytes": 50998,
+    "sha256": "2d08af99cd11b9957584211bd782323b122454dddd9042859fc790a3b36366b8"
+  },
+  "comune_nil_boundaries.geojson": {
+    "source": "Comune di Milano",
+    "dataset_id": "ds964-nil-vigenti-pgt-2030",
+    "title": "Nuclei d'Identità Locale (NIL) VIGENTI - PGT 2030",
+    "licence": "Creative Commons Attribution",
+    "dataset_modified": "2026-05-08T10:22:55.728611",
+    "retrieved_utc": "2026-12-12T16:03:41+00:00",
+    "method": "CKAN package_show + GeoJSON download",
+    "resource_id": "9c4e0776-56fc-4f3d-8a90-f4992a3be426",
+    "url": "https://dati.comune.milano.it/dataset/e8e765fc-d882-40b8-95d8-16ff3d39eb7c/resource/9c4e0776-56fc-4f3d-8a90-f4992a3be426/download/ds964_nil_wm.geojson",
+    "records": 88,
+    "bytes": 1023545,
+    "sha256": "780dfb9b3d18b11fd905e53c7faf634c2fdde76d057362da47e41505b66ccd4d"
+  },
+  "wikidata_landmarks.json": {
+    "source": "Wikidata",
+    "method": "SPARQL query",
+    "url": "https://query.wikidata.org/sparql",
+    "query": "SELECT ?item ?itemLabel ?coord ?sitelinks\n       (GROUP_CONCAT(DISTINCT ?typeLabel; separator=\"|\") AS ?types)\nWHERE {\n  ?item wdt:P131+ wd:Q490 ;\n        wdt:P625 ?coord ;\n        wikibase:sitelinks ?sitelinks .\n  FILTER(?sitelinks >= 8)\n  OPTIONAL { ?item wdt:P31 ?t . ?t rdfs:label ?typeLabel FILTER(lang(?typeLabel) = \"en\") }\n  SERVICE wikibase:label { bd:serviceParam wikibase:language \"it,en\". }\n}\nGROUP BY ?item ?itemLabel ?coord ?sitelinks",
+    "licence": "CC0",
+    "records": 311,
+    "retrieved_utc": "2026-12-12T16:03:50+00:00",
+    "bytes": 208842,
+    "sha256": "3df6a4189a26211a887e0ad2103487c61d715e621e9754a9555a0acdf97c878b"
+  }
+}
