@@ -6,7 +6,7 @@
     "snapshot": "2026-09-19",
     "licence": "CC BY 4.0",
     "records": 25338,
-    "retrieved_utc": "2026-12-12T16:03:40+00:00",
+    "retrieved_utc": "2026-12-14T02:34:01+00:00",
     "bytes": 14955780,
     "sha256": "23f51e357f0a779522ca4bdb5fb6fc1f7f98aa93c2711200085c813721368bd3"
   },
@@ -17,7 +17,7 @@
     "snapshot": "2026-09-19",
     "licence": "CC BY 4.0",
     "records": 88,
-    "retrieved_utc": "2026-12-12T16:03:40+00:00",
+    "retrieved_utc": "2026-12-14T02:34:02+00:00",
     "bytes": 156289,
     "sha256": "6e0dfe3f1723a02ff040076a2bcd4ef34eed0d7a4a2ab704090b324eaf3b0179"
   },
@@ -27,7 +27,7 @@
     "title": "ATM - Fermate linee metropolitane",
     "licence": "Creative Commons Attribution",
     "dataset_modified": "2026-07-24T14:01:45.889813",
-    "retrieved_utc": "2026-12-12T16:03:40+00:00",
+    "retrieved_utc": "2026-12-14T02:34:02+00:00",
     "method": "CKAN package_show + datastore_search (paged)",
     "resource_id": "0f4d4d05-b379-45a4-9a10-412a34708484",
     "url": "https://dati.comune.milano.it/api/3/action/datastore_search?resource_id=0f4d4d05-b379-45a4-9a10-412a34708484",
@@ -49,7 +49,7 @@
     "title": "ATM - Percorsi linee metropolitane",
     "licence": "Creative Commons Attribution",
     "dataset_modified": "2026-07-24T14:01:42.916478",
-    "retrieved_utc": "2026-12-12T16:03:41+00:00",
+    "retrieved_utc": "2026-12-14T02:34:03+00:00",
     "method": "CKAN package_show + datastore_search (paged)",
     "resource_id": "f3ce3f16-0e13-4136-bbe1-d1b37b612f6f",
     "url": "https://dati.comune.milano.it/api/3/action/datastore_search?resource_id=f3ce3f16-0e13-4136-bbe1-d1b37b612f6f",
@@ -74,7 +74,7 @@
     "title": "ATM - Composizione percorsi linee metropolitane",
     "licence": "Creative Commons Attribution",
     "dataset_modified": "2026-07-24T14:01:47.776104",
-    "retrieved_utc": "2026-12-12T16:03:41+00:00",
+    "retrieved_utc": "2026-12-14T02:34:03+00:00",
     "method": "CKAN package_show + datastore_search (paged)",
     "resource_id": "0555a0ae-9493-46ca-bc3d-65544f4e99b2",
     "url": "https://dati.comune.milano.it/api/3/action/datastore_search?resource_id=0555a0ae-9493-46ca-bc3d-65544f4e99b2",
@@ -93,7 +93,7 @@
     "title": "Nuclei d'Identità Locale (NIL) VIGENTI - PGT 2030",
     "licence": "Creative Commons Attribution",
     "dataset_modified": "2026-05-08T10:22:55.728611",
-    "retrieved_utc": "2026-12-12T16:03:41+00:00",
+    "retrieved_utc": "2026-12-14T02:34:04+00:00",
     "method": "CKAN package_show + GeoJSON download",
     "resource_id": "9c4e0776-56fc-4f3d-8a90-f4992a3be426",
     "url": "https://dati.comune.milano.it/dataset/e8e765fc-d882-40b8-95d8-16ff3d39eb7c/resource/9c4e0776-56fc-4f3d-8a90-f4992a3be426/download/ds964_nil_wm.geojson",
@@ -108,8 +108,8 @@
     "query": "SELECT ?item ?itemLabel ?coord ?sitelinks\n       (GROUP_CONCAT(DISTINCT ?typeLabel; separator=\"|\") AS ?types)\nWHERE {\n  ?item wdt:P131+ wd:Q490 ;\n        wdt:P625 ?coord ;\n        wikibase:sitelinks ?sitelinks .\n  FILTER(?sitelinks >= 8)\n  OPTIONAL { ?item wdt:P31 ?t . ?t rdfs:label ?typeLabel FILTER(lang(?typeLabel) = \"en\") }\n  SERVICE wikibase:label { bd:serviceParam wikibase:language \"it,en\". }\n}\nGROUP BY ?item ?itemLabel ?coord ?sitelinks",
     "licence": "CC0",
     "records": 311,
-    "retrieved_utc": "2026-12-12T16:03:50+00:00",
+    "retrieved_utc": "2026-12-14T02:34:11+00:00",
     "bytes": 208842,
-    "sha256": "3df6a4189a26211a887e0ad2103487c61d715e621e9754a9555a0acdf97c878b"
+    "sha256": "bc4c9af78cf333c1e3af0c3aed87d789c3e0fac6e4f377d595712e2bb7032045"
   }
 }

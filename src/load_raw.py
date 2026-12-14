@@ -29,7 +29,8 @@ from src import config as C
 from src.db import get_driver, run_cypher_file
 
 BATCH = 2000
-PROJECT_LABELS = ["Listing", "Host", "Neighbourhood", "NIL", "MetroStop", "MetroRoute", "Landmark", "Dataset"]
+PROJECT_LABELS = ["Listing", "Host", "Neighbourhood", "NIL", "MetroStop", "MetroRoute", "Landmark", "Dataset",
+                  "Station"]  # Station: created by src.load_clean (STEP 4)
 
 
 # --------------------------------------------------------------------- helpers

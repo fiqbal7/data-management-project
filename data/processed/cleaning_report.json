@@ -1,0 +1,76 @@
+{
+  "listings": {
+    "rows": 25338,
+    "price_missing": 3684,
+    "price_fence_eur": [
+      22.89,
+      1416.44
+    ],
+    "price_below_fence": 19,
+    "price_above_fence": 122,
+    "not_entire_home": 3029,
+    "minimum_nights_missing": 152,
+    "not_short_term": 3662,
+    "duplicates": 191,
+    "exclusion_reason_first": {
+      "price_missing": 3684,
+      "not_entire_home": 2495,
+      "not_short_term": 1881,
+      "price_out_of_range": 141,
+      "duplicate": 47
+    },
+    "in_analysis": 17090
+  },
+  "metro": {
+    "stops": 130,
+    "stations": 125,
+    "merged_pairs": [
+      {
+        "stop_a": "SAN AMBROGIO",
+        "stop_b": "S.AMBROGIO",
+        "distance_m": 22
+      },
+      {
+        "stop_a": "LOTTO M5",
+        "stop_b": "LOTTO FIERAMILANOCITY",
+        "distance_m": 71
+      },
+      {
+        "stop_a": "LORETO M2",
+        "stop_b": "LORETO M1",
+        "distance_m": 231
+      },
+      {
+        "stop_a": "DUOMO M3",
+        "stop_b": "DUOMO M1",
+        "distance_m": 111
+      },
+      {
+        "stop_a": "CADORNA FN M2",
+        "stop_b": "CADORNA FN M1",
+        "distance_m": 53
+      }
+    ],
+    "interchange_stations": 9
+  },
+  "landmarks": {
+    "rows": 311,
+    "items": 299,
+    "multi_coordinate_items": 12,
+    "exclusion_reason": {
+      "transport_station": 113,
+      "not_a_place": 36,
+      "conflicting_coordinates": 3,
+      "outside_milan": 2
+    },
+    "in_analysis": 145,
+    "category": {
+      "religious": 43,
+      "architecture": 39,
+      "museum_culture": 34,
+      "education_health": 16,
+      "park_square": 8,
+      "sport_venue": 5
+    }
+  }
+}

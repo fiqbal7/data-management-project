@@ -51,11 +51,29 @@ Every source node also has `source` (the provider's name). All points are WGS84 
 - **Geometries.** Polygons are kept as GeoJSON text; spatial joins are computed in Python (GeoPandas,
   EPSG:32632) and stored back as relationships.
 
-## Planned (STEP 4-5)
+## Added by cleaning (STEP 4, `python -m src.load_clean`)
+
+Raw properties are kept unchanged; the cleaned values are added next to them.
+
+```
+ (:MetroStop)-[:AT_STATION]->(:Station)        interchanges published as one stop per line become one station
+```
+
+| Label | New properties |
+|---|---|
+| `Listing` | `price_eur`, `price_per_guest`, `is_entire_home`, `is_short_term`, `price_valid`, `is_duplicate`, `duplicate_of`, `in_analysis`, `exclusion_reason` (first rule that excludes the listing) |
+| `Station` (new, key `station_id` = lowest member `stop_id`) | `name`, `lines` (list of int), `n_lines`, `location` (mean of the member stops) |
+| `Landmark` | `category`, `in_analysis`, `exclusion_reason`, `location_clean` (centroid, only for landmarks in the analysis), `coord_spread_m` |
 
 | Relationship | Meaning |
 |---|---|
-| `(MetroStop)-[:NEXT {line}]->(MetroStop)` | consecutive stops on a line (network for stops-from-Duomo) |
-| `(Listing)-[:NEAREST_STATION {distance_m}]->(MetroStop)` | nearest metro station |
+| `(MetroStop)-[:AT_STATION]->(Station)` | every stop belongs to exactly one station (130 -> 125) |
+
+## Planned (STEP 5)
+
+| Relationship | Meaning |
+|---|---|
+| `(Station)-[:NEXT {line}]->(Station)` | consecutive stations on a line (network for stops-from-Duomo) |
+| `(Listing)-[:NEAREST_STATION {distance_m}]->(Station)` | nearest metro station |
 | `(Listing)-[:NEAR_LANDMARK {distance_m}]->(Landmark)` | landmarks within 750 m |
 | `(Listing)-[:IN_NIL]->(NIL)` | point-in-polygon of the listing in the official NIL area |

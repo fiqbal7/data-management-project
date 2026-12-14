@@ -28,14 +28,14 @@ DBMS: Neo4j (one DBMS only). Spatial work in Python (GeoPandas, UTM 32N / EPSG:3
   prompt and iterations, verification, link to conversation).
 
 ## Plan
-- Week 1 (12-18 Dec): acquisition (DONE: src/acquire.py), load raw data into Neo4j + schema + 1 query, publish `checkpoint`
-- Week 2: EDA + cleaning (price parsing and plausible range, short-term = min nights < 30, entire homes,
-  price per guest, duplicates, merge interchange stations e.g. DUOMO M1/M3, clean Wikidata)
+- Week 1 (12-18 Dec): DONE - acquisition, raw load into Neo4j, schema, q0, tag `checkpoint`
+- Week 2: EDA + cleaning (DONE: src/clean.py, src/load_clean.py, notebooks/01_eda_cleaning.ipynb;
+  17,090 listings in analysis, 130 stops -> 125 :Station, 145 landmarks)
 - Week 3: integration (metro NEXT network, nearest station + distance, stops from Duomo, landmarks within 750 m,
   listing -> NIL), measure integration errors
 - Week 4: quality before/after, queries Q1 metro-distance bands, Q2 landmark counts, Q3 within-NIL check, Q4 stops from Duomo
 - Week 5: README, checks, report PDF (English), slides, AI appendix, `final` release, submission form
 
 ## Conventions
-- Run scripts from repo root as modules: `python -m src.acquire`
+- Run scripts from repo root as modules: acquire -> load_raw -> clean -> load_clean -> run_queries
 - Raw files in data/raw/ (not committed; manifest.json is). Processed files in data/processed/.
